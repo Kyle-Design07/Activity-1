@@ -1,1 +1,104 @@
-# Activity-1
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Theme</title>
+
+  <style>
+    :root {
+      --primary: #183153;
+      --background: #f4f7fb;
+      --accent: #18a6a0;
+      --text: #253247;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--background);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 20px 20px;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+      padding: 10px 5px;
+    }
+
+    h1 {
+      font-size: 36px;
+      line-height: 1.2;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 26px;
+      line-height: 1.3;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid #dbe3ee;
+      border-radius: 5px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .note {
+      background: #e8f8f6;
+      border-left: 4px solid var(--accent);
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Color Theme</h1>
+  </header>
+
+  <main>
+    <div class="panel">
+      <h1>Journal</h1>
+      <h2>Paano mag mahal si Kyle Dalusung</h2>
+      <p> Hi guyss pag nag mahal ako ng tao, lagi itong totoo, laging kong ibibigay lahat ng aking makakaya para mabigyan ang taong yon ng pagmamahal na deserve nya.
+</p>
+      <p>
+        <a href="#">Click this accent link</a>
+      </p>
+    </div>
+
+    <div class="note">
+      <b>Important Note:</b>
+      Add your highlighted message or callout text inside this teal-accented box.
+    </div>
+  </main>
+</body>
+</html>
