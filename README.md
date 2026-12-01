@@ -40,42 +40,7 @@
     h1 {
       font-size: 36px;
       line-height: 1.2;
-    }
-
-    h2 {
-      color: var(--primary);
-      font-size: 26px;
-      line-height: 1.3;
-    }
-
-    p {
-      font-size: 16px;
-      line-height: 1.65;
-    }
-
-    a {
-      color: var(--accent);
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .panel {
-      background: white;
-      border: 1px solid #dbe3ee;
-      border-radius: 5px;
-      padding: 20px;
-      margin: 20px 0;
-    }
-
-    .note {
-      background: #e8f8f6;
-      border-left: 4px solid var(--accent);
-      padding: 15px;
-      margin-top: 20px;
+  
     }
   </style>
 </head>
