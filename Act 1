@@ -6,10 +6,10 @@
   <title>Activity 1: Color Theme</title>
   <style>
     :root {
-      --primary: #1e3a8a;    /* Deep Navy */
-      --background: #f8fafc; /* Off-White */
-      --accent: #d97706;     /* Warm Amber */
-      --text-dark: #0f172a;  /* High-contrast dark slate */
+      --primary: #1e3a8a;    
+      --background: #f8fafc; 
+      --accent: #d97706;     
+      --text-dark: #0f172a; 
     }
 
     body {
@@ -52,7 +52,7 @@
   </header>
 
   <main>
-    <p>Welcome to the page. Notice how the text remains readable against the soft background.</p>
+    <p>Welcome to the page. </p>
     <p>Visit our <a href="#">documentation page</a> for more details.</p>
     <button class="btn">Get Started</button>
   </main>
