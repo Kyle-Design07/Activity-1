@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 1: Color Theme</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;    /* Deep Navy */
+      --background: #f8fafc; /* Off-White */
+      --accent: #d97706;     /* Warm Amber */
+      --text-dark: #0f172a;  /* High-contrast dark slate */
+    }
+
+    body {
+      background-color: var(--background);
+      color: var(--text-dark);
+      margin: 0;
+      padding: 20px;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .btn {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Coordinated Site</h1>
+  </header>
+
+  <main>
+    <p>Welcome to the page. Notice how the text remains readable against the soft background.</p>
+    <p>Visit our <a href="#">documentation page</a> for more details.</p>
+    <button class="btn">Get Started</button>
+  </main>
+</body>
+</html>
