@@ -1,25 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
-  <header>
-    <h1>Color Theme</h1>
-  </header>
+<style>
+  :root {
+    --primary: #183153;
+    --background: #f4f7fb;
+    --accent: #18a6a0;
+    --text: #253247;
+  }
 
-  <main>
+  * {
+    box-sizing: border-box;
+  }
+
+  .activity-wrapper {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 20px;
+  }
+
+  .activity-header {
+    /* Dark blue background removed */
+    background: transparent;
+    color: var(--primary);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px 5px 0 5px;
+  }
+
+  .activity-header h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .activity-main {
+    max-width: 800px;
+    margin: auto;
+    padding: 10px 5px;
+  }
+
+  .activity-main h1 {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  .activity-main h2 {
+    color: var(--primary);
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .activity-main p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .activity-main a {
+    color: var(--accent);
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .activity-main a:hover {
+    text-decoration: underline;
+  }
+
+  .panel {
+    background: white;
+    border: 1px solid #dbe3ee;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px 0;
+  }
+
+  .note {
+    background: #e8f8f6;
+    border-left: 4px solid var(--accent);
+    padding: 15px;
+    margin-top: 20px;
+  }
+</style>
+
+<div class="activity-wrapper">
+  <div class="activity-header">
+    <h1>Color Theme</h1>
+  </div>
+
+  <div class="activity-main">
     <div class="panel">
       <h1>Journal</h1>
       <h2>Paano mag mahal si Kyle Dalusung</h2>
-      <p> Hi guyss pag nag mahal ako ng tao, lagi itong totoo, laging kong ibibigay lahat ng aking makakaya para mabigyan ang taong yon ng pagmamahal na deserve nya.
-</p>
+      <p>Hi guyss pag nag mahal ako ng tao, lagi itong totoo, laging kong ibibigay lahat ng aking makakaya para mabigyan ang taong yon ng pagmamahal na deserve nya.</p>
       <p>
-        <a href= "https://www.youtube.com/watch?v=hlOwOFJJ-RI" target="_blank" rel="noopener noreferrer">Click this accent link</a>
+        <a href="https://www.youtube.com/watch?v=hlOwOFJJ-RI" target="_blank" rel="noopener noreferrer">Click this accent link</a>
       </p>
     </div>
      <div class="note">
       <b>Important Note:</b>
-     All of things you want, I will give it to you!
-    </div>
+      All of things you want, I will give it to you!
 
-   
-  </main>
-</body>
-</html>
+  </div>
+</div>
